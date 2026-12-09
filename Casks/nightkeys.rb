@@ -1,6 +1,6 @@
 cask "nightkeys" do
-  version "1.0.6"
-  sha256 "c4822732c2068cf08ea82da321e2c5b6e85ef9b73716a426aa5bba1503643e39"
+  version "1.0.7"
+  sha256 "22c354d5bacdd06708617e74efbea83475924e69b65afd24cf09a8595b336918"
 
   url "https://github.com/fratayaydn/nightkeys/releases/download/v#{version}/NightKeys-#{version}.dmg"
   name "NightKeys"
