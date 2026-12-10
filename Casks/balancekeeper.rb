@@ -1,6 +1,6 @@
 cask "balancekeeper" do
-  version "1.0.3"
-  sha256 "b3aaab2855772114620c285d7ae5a1bea1d784b6fb99aeb8b33f0421e9ade18a"
+  version "1.0.4"
+  sha256 "4684fe9742688fe2790233f93b363b666466136db2ec23aca6e6f5430e957a57"
 
   url "https://github.com/fratayaydn/balancekeeper/releases/download/v#{version}/BalanceKeeper-#{version}.dmg"
   name "BalanceKeeper"

@@ -1,6 +1,6 @@
 cask "capsnow" do
-  version "1.0.2"
-  sha256 "52ceeb16df3b1216fde0add7bbbef71e1d841db55bb8a145f54d619ccad425d1"
+  version "1.0.3"
+  sha256 "f612c2cbe932738bcbd034d22571193bac4e27c39f77e682bcea7cbf10605ef4"
 
   url "https://github.com/fratayaydn/capsnow/releases/download/v#{version}/CapsNow-#{version}.dmg"
   name "CapsNow"

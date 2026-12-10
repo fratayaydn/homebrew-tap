@@ -1,6 +1,6 @@
 cask "mickeeper" do
-  version "1.0.3"
-  sha256 "93e6bac4b5f9329d14173ba96047dcc01aa8ade50f6aae7782e0472c7ad1bf83"
+  version "1.0.4"
+  sha256 "260e163cab0b7a63643c5c75f97b84392075969560678f1288165360598194c4"
 
   url "https://github.com/fratayaydn/mickeeper/releases/download/v#{version}/MicKeeper-#{version}.dmg"
   name "MicKeeper"

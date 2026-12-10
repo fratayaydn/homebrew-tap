@@ -1,6 +1,6 @@
 cask "fullscreenkeeper" do
-  version "1.0.5"
-  sha256 "6211cbe755c8dbce23dc1ba446bbb41878d5809d9b2a29a89e1952b11c7967a1"
+  version "1.0.6"
+  sha256 "f4b183a4541f49ca07791700ce072dfb8634ad364e6492d56f0ddfeddd67d220"
 
   url "https://github.com/fratayaydn/fullscreenkeeper/releases/download/v#{version}/FullscreenKeeper-#{version}.dmg"
   name "FullscreenKeeper"
